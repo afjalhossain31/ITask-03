@@ -1,8 +1,0 @@
-[build]
-  functions = "netlify/functions"
-
-[[redirects]]
-  from = "/abdullahalafjal31_gmail_com"
-  to = "/.netlify/functions/lcm"
-  status = 200
-  force = true
