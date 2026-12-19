@@ -14,6 +14,7 @@ function parseNaturalNumber(str) {
         return null;
     }
 }
+
 function gcd(a, b) {
     while (b !== 0n) {
         const temp = b;
