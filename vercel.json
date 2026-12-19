@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/abdullahalafjal31_gmail_com",
-      "destination": "/api/lcm"
+      "destination": "/api/index"
     }
   ]
 }
